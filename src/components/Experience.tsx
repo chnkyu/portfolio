@@ -2,12 +2,13 @@ import { experiences } from '../data/experience';
 
 export default function Experience() {
   const first = experiences[experiences.length - 1].period.slice(0, 4);
+  const last = experiences[0].current ? 'NOW' : experiences[0].period.split(' — ')[1].slice(0, 4);
   return (
     <section className="exp gutter" id="experience" aria-labelledby="exp-title">
       <div className="exp-head">
         <h2 className="exp-title" id="exp-title">Experience</h2>
         <span className="exp-span">
-          {first} — NOW · {experiences.length}곳
+          {first} — {last} · {experiences.length}곳
         </span>
       </div>
       <ul className="exp-list">

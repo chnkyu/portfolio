@@ -11,18 +11,19 @@ export interface Experience {
 export const experiences: Experience[] = [
   {
     company: '비오시스템즈',
-    period: '2025.02 — 현재',
+    period: '2025.02 — 2026.11',
     role: '퍼블리셔 · React UI 개발',
-    current: true,
     what: '롯데렌탈 T car · 마이카세이브 PC/모바일 프론트 UI 주 담당',
     highlights: [
       '기획·디자인·개발로 구성된 채널 팀에서 요청 접수 → 디자인 전달 → 퍼블리싱 → 개발 전달까지 담당',
       '월 20건 이상 운영 요청 처리 (배너, 이벤트 페이지, 화면 수정, 신규 기능 UI, 오류 대응)',
+      'React 화면에서 API 응답 데이터에 맞춘 렌더링과 로딩·에러 처리 UI 작업',
       '버튼·팝업·바텀시트·차량카드 등 공통 컴포넌트와 디자인 토큰(variables.scss) 구축으로 반복 작업 단축',
-      'Storybook을 직접 제안·구축해 개발계 서버에 배포, 개발 참고와 디자인 검수에 활용 (운영 반영)',
+      'Storybook을 직접 제안·구축해 개발계 서버에 배포, 내부 개발 참고용으로 활용',
+      'Claude Code로 Figma 시안 퍼블리싱과 시안 ↔ 화면 자동 검수 워크플로를 직접 구성해 실무에 활용',
       '함수형·클래스형 혼재 레거시에서 Invalid hook call 이슈를 라이브러리 대체로 해결',
     ],
-    stack: ['React 18', 'SCSS Module', 'styled-components', 'Storybook', 'Thymeleaf', 'Jira'],
+    stack: ['React 18', 'SCSS Module', 'styled-components', 'Storybook', 'Thymeleaf', 'Jira', 'Claude Code'],
   },
   {
     company: '서남아이에스',
